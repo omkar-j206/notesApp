@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Welcome · Flask Notes{% endblock %}
+{% block content %}
+<div class="text-center py-5">
+  <h1 class="display-5 fw-bold">Welcome to Flask Notes</h1>
+  <p class="lead">A simple, secure place for your personal notes.</p>
+  <div class="mt-4">
+    <a class="btn btn-primary btn-lg me-2" href="{{ url_for('register') }}">Get Started</a>
+    <a class="btn btn-outline-secondary btn-lg" href="{{ url_for('login') }}">Log In</a>
+  </div>
+</div>
+{% endblock %}
